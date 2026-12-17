@@ -4,14 +4,14 @@
 
 # GROUP 8 MEMBERS
 
-| No. | Name                      | Registration Number |
-| :-: | ------------------------- | ------------------- |
-|  1  | Byamugisha Alban          | 2025/BSE/062        |
-|  2  | Mayanja Chief Abusufian   | 2025/BSE/237        |
-|  3  | Mukiibi Jonathan Jeremiah | 2025/BSE/215        |
-|  4  | Arusio Simon Peter        | 2025/BSE/041        |
-|  5  | Taremwa Joas              | 2025/BSE/171        |
-|  6  | Ssekajigo Elvis Mark      | 2025/BSE/163        |
+| No. | Name                      |
+| :-: | ------------------------- |
+|  1  | Byamugisha Alban          |
+|  2  | Mayanja Chief Abusufian   |
+|  3  | Mukiibi Jonathan Jeremiah |
+|  4  | Arusio Simon Peter        |
+|  5  | Taremwa Joas              |
+|  6  | Ssekajigo Elvis Mark      |
 
 ### Repository Link
 
