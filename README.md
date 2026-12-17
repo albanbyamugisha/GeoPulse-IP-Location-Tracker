@@ -4,14 +4,14 @@
 
 # GROUP 8 MEMBERS
 
-| No. | Name                      | Registration Number |
-| :-: | ------------------------- | ------------------- |
-|  1  | Byamugisha Alban          | 2025/BSE/062        |
-|  2  | Mayanja Chief Abusufian   | 2025/BSE/237        |
-|  3  | Mukiibi Jonathan Jeremiah | 2025/BSE/215        |
-|  4  | Arusio Simon Peter        | 2025/BSE/041        |
-|  5  | Taremwa Joas              | 2025/BSE/171        |
-|  6  | Ssekajigo Elvis Mark      | 2025/BSE/163        |
+| No. | Name                      |
+| :-: | ------------------------- |
+|  1  | Byamugisha Alban          |
+|  2  | Mayanja Chief Abusufian   |
+|  3  | Mukiibi Jonathan Jeremiah |
+|  4  | Arusio Simon Peter        |
+|  5  | Taremwa Joas              |
+|  6  | Ssekajigo Elvis Mark      |
 
 ### Repository Link
 
@@ -34,7 +34,17 @@ GeoPulse is a client-side GIS dashboard that estimates the geographic location a
 - Handles invalid input, private/reserved addresses, API rate limits, network failures, malformed responses, missing coordinates, and request timeouts without inventing locations.
 - Works on desktop, tablet, and mobile layouts.
 
-## Technology
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/html5.svg" width="36" height="36" alt=""><br>HTML</td>
+    <td align="center"><img src="docs/icons/css.svg" width="36" height="36" alt=""><br>CSS</td>
+    <td align="center"><img src="docs/icons/javascript.svg" width="36" height="36" alt=""><br>JavaScript</td>
+    <td align="center"><img src="docs/icons/leaflet.svg" width="36" height="36" alt=""><br>Leaflet</td>
+    <td align="center"><img src="docs/icons/openstreetmap.svg" width="36" height="36" alt=""><br>OpenStreetMap</td>
+  </tr>
+</table>
 
 - HTML5, CSS3, and vanilla JavaScript (no framework and no build step)
 - Leaflet 1.9.4 for the interactive map
